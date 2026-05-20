@@ -5,7 +5,7 @@ import { router } from "./src/Router/studentRouter.js";
 conn();
 import express from "express";
 const app = express();
-app.use("/v2", router);
+app.use("/api", router);
 
 const PORT = process.env.PORT ||4000
 app.listen(PORT,()=>{
